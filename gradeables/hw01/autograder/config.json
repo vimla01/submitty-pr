@@ -1,0 +1,19 @@
+{
+    "autograding": {
+        "submission_to_runner": [ "*.py" ]
+    },
+    "testcases": [
+        {
+            "title": "Hello Submitty",
+            "command": "python3 hello.py",
+            "points": 10,
+            "validation": [
+                {
+                    "method": "fileExists",
+                    "actual_file": "STDOUT.txt",
+                    "description": "Program Output"
+                }
+            ]
+        }
+    ]
+}

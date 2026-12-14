@@ -1,0 +1,26 @@
+{
+    "id": "hw01",
+    "title": "Homework 1: Hello Submitty",
+    "instructions_url": "https://example.com/courses/science/hw01",
+    "syllabus_bucket": "homework",
+    "settings": {
+        "ta_grading": true,
+        "student_view": true,
+        "student_submit": true,
+        "student_download": true,
+        "late_days": 2,
+        "precision": 0.5,
+        "grade_inquiry_allowed": true
+    },
+    "dates": {
+        "ta_view_start_date": "2026-01-05 00:00:00",
+        "submission_open_date": "2026-01-06 00:00:00",
+        "submission_due_date": "2026-06-10 23:59:59",
+        "grade_start_date": "2026-06-11 00:00:00",
+        "grade_due_date": "2026-06-20 00:00:00",
+        "grade_released_date": "2026-06-21 00:00:00",
+        "team_lock_date": "2026-06-10 23:59:59",
+        "grade_inquiry_start_date": "2026-06-21 00:00:00",
+        "grade_inquiry_due_date": "2026-06-28 23:59:59"
+    }
+}
